@@ -1,3 +1,4 @@
+
 import matplotlib.pyplot as plt
 
 def plot_2d_data(x, y, title="Linear Data"):
@@ -6,3 +7,4 @@ def plot_2d_data(x, y, title="Linear Data"):
     plt.xlabel("x1")
     plt.ylabel("x2")
     plt.show()
+    plt.savefig("1.png")

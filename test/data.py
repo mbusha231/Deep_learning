@@ -8,5 +8,5 @@ def generate_linear_data(n=100):
 
 def generate_xor_data(n=200):
     x = np.random.randn(n,2)
-    y = ((x[:,0]>0) ^ (x[:,1]>1)).astype(int)
+    y = ((x[:,0]>0) ^ (x[:,1]>0)).astype(int)
     return x, y
