@@ -1,6 +1,4 @@
 # DL Project
-configs 
-    for constant values
 
 src
     _init_.py
